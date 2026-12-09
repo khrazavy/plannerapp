@@ -148,7 +148,7 @@ export function buildCanvasPdfHtml(
   }
   .canvas-grid {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(10, 1fr);
     gap: 6px;
     padding: 6px;
     background: #e5e7eb;
